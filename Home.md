@@ -6,7 +6,8 @@ This project was aimed at creating geospatial analysis of the relationship betwe
 
 While it is well known that Baltimore has poorly funded public transportation systems, it may be less obvious how this infrastructure is disproportionately accessible based on factors such as race.
 
-![Map of Baltimore](Project1/Baltimore.jpg)
+![](Project1/Baltimore.jpg)
+
 
 
 As seen in the map above, Baltimore railways and Circulator busses are highlighted in Yellow and blue respectively, contrasting heavily against the neighborhoods with the highest white populations (highlighted in Black and Dark purple).
@@ -19,6 +20,5 @@ The main pieces of data that were used in this project were 2010 Census blocks, 
 and the Baltimore City Polygon (Used Only for the drop shadow), taken from http://gis-baltimore.opendata.arcgis.com/.
 
 To manipulate this data, I used a Spatialite database (*pictured bellow*) to organize the data, as well as a series of simple SQL queries (*also pictured bellow*) to determine what percentage of each transit system serviced majority white populations. From here, it was mererely a matter of stylizing the map in such a way that adequately represented the data, but did so in an attractive, easy to read manner.
-
+![](         Project1/Baltimore.jpg       ) ![](         Project1/Baltimore.jpg       )
 Finally, I chose make a 3D model of my map in order to display the contours of Baltimore (Pictured Bellow), which is especially important when evaluating the severity of transit disparity. Steeper parts of the city may require greater transit density.
-![](C:\UMBC\486\Project1\Maps-20181009T002512Z-001\Maps\3D1.png) ![](C:\UMBC\486\Project1\Maps-20181009T002512Z-001\Maps\3D2.png)

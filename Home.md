@@ -6,7 +6,7 @@ This project was aimed at creating geospatial analysis of the relationship betwe
 
 While it is well known that Baltimore has poorly funded public transportation systems, it may be less obvious how this infrastructure is disproportionately accessible based on factors such as race.
 
-![Map of Baltimore](C:\UMBC\486\Project1\Maps-20181009T002512Z-001\Maps\Baltimore.jpg)
+![Map of Baltimore](Project1/Baltimore.jpg)
 
 
 As seen in the map above, Baltimore railways and Circulator busses are highlighted in Yellow and blue respectively, contrasting heavily against the neighborhoods with the highest white populations (highlighted in Black and Dark purple).
